@@ -247,6 +247,10 @@ $fieldAttrs = static function (string $field) use ($errors): string {
                     <div><span class="contact-list__label">Website</span><a href="<?= e(SITE_URL . '/') ?>"><?= e(SITE_DOMAIN) ?></a></div>
                 </li>
                 <li>
+                    <span class="contact-list__icon"><?= icon('linkedin-in') ?></span>
+                    <div><span class="contact-list__label">LinkedIn</span><a href="<?= e(LINKEDIN_URL) ?>" target="_blank" rel="noopener noreferrer">Windels Marketplace Community<span class="visually-hidden"> (opens in a new tab)</span></a></div>
+                </li>
+                <li>
                     <span class="contact-list__icon"><?= icon('location-dot') ?></span>
                     <div><span class="contact-list__label">Country</span><strong><?= e(COMPANY_COUNTRY) ?></strong></div>
                 </li>

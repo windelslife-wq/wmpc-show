@@ -59,6 +59,7 @@ require __DIR__ . '/includes/header.php';
                 <div><dt><?= icon('clock') ?> Status</dt><dd><span class="tag tag--status"><span class="status-dot" aria-hidden="true"></span><?= e(DEVELOPMENT_STATUS) ?></span></dd></div>
                 <div><dt><?= icon('envelope') ?> Email</dt><dd><a href="mailto:<?= e(CONTACT_EMAIL) ?>"><?= e(CONTACT_EMAIL) ?></a></dd></div>
                 <div><dt><?= icon('globe') ?> Website</dt><dd><a href="<?= e(SITE_URL . '/') ?>"><?= e(SITE_DOMAIN) ?></a></dd></div>
+                <div><dt><?= icon('linkedin-in') ?> LinkedIn</dt><dd><a href="<?= e(LINKEDIN_URL) ?>" target="_blank" rel="noopener noreferrer">Windels Marketplace Community<span class="visually-hidden"> (opens in a new tab)</span></a></dd></div>
             </dl>
         </div>
     </div>

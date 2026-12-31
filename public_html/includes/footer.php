@@ -29,6 +29,14 @@ if (!defined('WMPC_APP')) {
                     <span class="status-dot" aria-hidden="true"></span>
                     Platform Under Development
                 </span>
+                <ul class="social-links" aria-label="Follow WMPC">
+                    <li>
+                        <a class="social-link" href="<?= e(LINKEDIN_URL) ?>" target="_blank" rel="noopener noreferrer"
+                           aria-label="WMPC on LinkedIn (opens in a new tab)" title="LinkedIn">
+                            <?= icon('linkedin-in') ?>
+                        </a>
+                    </li>
+                </ul>
             </div>
 
             <div class="footer-col">
@@ -58,6 +66,7 @@ if (!defined('WMPC_APP')) {
                     <li><?= icon('building') ?><span><?= e(COMPANY_NAME) ?></span></li>
                     <li><?= icon('envelope') ?><a href="mailto:<?= e(CONTACT_EMAIL) ?>"><?= e(CONTACT_EMAIL) ?></a></li>
                     <li><?= icon('globe') ?><a href="<?= e(SITE_URL . '/') ?>"><?= e(SITE_DOMAIN) ?></a></li>
+                    <li><?= icon('linkedin-in') ?><a href="<?= e(LINKEDIN_URL) ?>" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
                     <li><?= icon('location-dot') ?><span><?= e(COMPANY_COUNTRY) ?></span></li>
                 </ul>
             </div>
