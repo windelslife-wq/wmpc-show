@@ -1,0 +1,7 @@
+/* Loaded only when JavaScript is disabled (via <noscript>). */
+@media (max-width: 1079.98px) {
+    .nav-toggle { display: none; }
+    .site-header__inner { flex-wrap: wrap; }
+    .site-nav { position: static; display: flex; box-shadow: none; border: 0; padding: 0 0 16px; }
+}
+.back-to-top { display: none; }
