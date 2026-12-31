@@ -6,6 +6,7 @@ The official public website for **Windels Marketplace Community (WMPC)**, develo
 - Plain PHP 8.1+, HTML5, CSS3 and vanilla JavaScript. No WordPress, no database, no Composer, no Node.js on the server.
 - Works on standard cPanel shared hosting (Apache or LiteSpeed) and is ready to put behind Cloudflare.
 - Live domain: **https://windelslife.com** · Contact: **info@windelslife.com**
+- LinkedIn: **https://www.linkedin.com/company/windels-marketplace-community**
 
 ---
 
@@ -68,7 +69,7 @@ Clean URLs: `/about`, `/contact`, `/privacy`, `/terms`. Requests to `/about.php`
 
 | What | Where |
 | --- | --- |
-| Domain, email, company details, legal "last updated" date | `includes/config.php` |
+| Domain, email, LinkedIn URL, company details, legal "last updated" date | `includes/config.php` |
 | Home page text | `index.php` |
 | Navigation & development bar | `includes/header.php` |
 | Footer | `includes/footer.php` |

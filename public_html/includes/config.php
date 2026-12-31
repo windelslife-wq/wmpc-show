@@ -26,6 +26,9 @@ const DEVELOPMENT_STATUS = 'Under Development';
 // Official business email (displayed on the site and receives contact-form messages).
 const CONTACT_EMAIL = 'info@windelslife.com';
 
+// Official social media profiles.
+const LINKEDIN_URL = 'https://www.linkedin.com/company/windels-marketplace-community';
+
 // "From" address used when the contact form sends mail.
 // It should be an address on your own domain so the message passes SPF/DMARC checks.
 // The visitor's address is placed in "Reply-To", so you can reply directly.
@@ -36,7 +39,7 @@ const MAIL_FROM_NAME = 'WMPC Website';
 const LEGAL_LAST_UPDATED = '31 December 2026';
 
 // Increase this when you change CSS/JS/images so browsers fetch the new version.
-const ASSET_VERSION = '1.1.0';
+const ASSET_VERSION = '1.2.0';
 
 // Contact-form anti-spam limits.
 const CONTACT_MIN_SECONDS = 3;       // Minimum time a human needs to fill in the form.

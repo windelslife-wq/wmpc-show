@@ -35,6 +35,7 @@ $structuredData = [
             'url'          => SITE_URL . '/',
             'logo'         => site_url('assets/images/logo.png'),
             'email'        => CONTACT_EMAIL,
+            'sameAs'       => [LINKEDIN_URL],
             'address'      => ['@type' => 'PostalAddress', 'addressCountry' => 'NG'],
             'contactPoint' => [
                 '@type'       => 'ContactPoint',

@@ -119,7 +119,8 @@ require __DIR__ . '/includes/header.php';
                 <strong><?= e(COMPANY_NAME) ?></strong><br>
                 <?= e(COMPANY_COUNTRY) ?><br>
                 Email: <a href="mailto:<?= e(CONTACT_EMAIL) ?>"><?= e(CONTACT_EMAIL) ?></a><br>
-                Website: <a href="<?= e(SITE_URL . '/') ?>"><?= e(SITE_DOMAIN) ?></a>
+                Website: <a href="<?= e(SITE_URL . '/') ?>"><?= e(SITE_DOMAIN) ?></a><br>
+                LinkedIn: <a href="<?= e(LINKEDIN_URL) ?>" target="_blank" rel="noopener noreferrer">Windels Marketplace Community<span class="visually-hidden"> (opens in a new tab)</span></a>
             </address>
         </article>
     </div>
