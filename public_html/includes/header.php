@@ -83,11 +83,11 @@ $structuredData = [
     <meta name="twitter:image" content="<?= e($ogImage) ?>">
 
     <!-- Icons -->
-    <link rel="icon" href="/favicon.ico" sizes="48x48">
-    <link rel="icon" href="<?= e(asset('images/favicon.svg')) ?>" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="icon" href="<?= e(asset('images/favicon-32.png')) ?>" type="image/png" sizes="32x32">
     <link rel="apple-touch-icon" href="<?= e(asset('images/apple-touch-icon.png')) ?>">
     <link rel="manifest" href="/site.webmanifest">
-    <meta name="theme-color" content="#070b16">
+    <meta name="theme-color" content="#e67817">
 
     <!-- Self-hosted fonts & styles (no external requests) -->
     <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -110,12 +110,12 @@ $structuredData = [
 
 <header class="site-header" id="top">
     <div class="container site-header__inner">
-        <a class="brand" href="/" aria-label="<?= e(SITE_NAME) ?> — home">
-            <img class="brand__logo" src="<?= e(asset('images/logo.png')) ?>" width="44" height="44" alt="">
-            <span class="brand__text">
-                <span class="brand__name"><?= e(SITE_NAME) ?></span>
-                <span class="brand__sub">by <?= e(COMPANY_NAME) ?></span>
-            </span>
+        <a class="brand" href="/">
+            <picture>
+                <source srcset="<?= e(asset('images/logo.webp')) ?>" type="image/webp">
+                <img class="brand__logo" src="<?= e(asset('images/logo.png')) ?>" width="640" height="148"
+                     alt="<?= e(SITE_NAME) ?> — home">
+            </picture>
         </a>
 
         <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">

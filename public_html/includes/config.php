@@ -36,7 +36,7 @@ const MAIL_FROM_NAME = 'WMPC Website';
 const LEGAL_LAST_UPDATED = '31 December 2026';
 
 // Increase this when you change CSS/JS/images so browsers fetch the new version.
-const ASSET_VERSION = '1.0.0';
+const ASSET_VERSION = '1.1.0';
 
 // Contact-form anti-spam limits.
 const CONTACT_MIN_SECONDS = 3;       // Minimum time a human needs to fill in the form.

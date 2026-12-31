@@ -14,12 +14,12 @@ if (!defined('WMPC_APP')) {
     <div class="container">
         <div class="footer-grid">
             <div class="footer-brand">
-                <a class="brand brand--footer" href="/" aria-label="<?= e(SITE_NAME) ?> — home">
-                    <img class="brand__logo" src="<?= e(asset('images/logo.png')) ?>" width="44" height="44" alt="" loading="lazy">
-                    <span class="brand__text">
-                        <span class="brand__name"><?= e(SITE_NAME) ?></span>
-                        <span class="brand__sub">by <?= e(COMPANY_NAME) ?></span>
-                    </span>
+                <a class="brand brand--footer" href="/">
+                    <picture>
+                        <source srcset="<?= e(asset('images/logo.webp')) ?>" type="image/webp">
+                        <img class="brand__logo" src="<?= e(asset('images/logo.png')) ?>" width="640" height="148"
+                             alt="<?= e(SITE_NAME) ?> — home" loading="lazy">
+                    </picture>
                 </a>
                 <p class="footer-about">
                     <?= e(SITE_NAME) ?> (<?= e(SITE_SHORT_NAME) ?>) is a global digital commerce platform

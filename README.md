@@ -45,13 +45,13 @@ public_html/
 ├── robots.txt
 ├── sitemap.xml
 ├── site.webmanifest
-├── favicon.ico
+├── favicon.ico            Cart icon from the official logo
 ├── assets/
 │   ├── css/style.css      Main stylesheet (custom, responsive, no framework)
 │   ├── css/nojs.css       Fallback used only when JavaScript is disabled
 │   ├── js/script.js       Mobile menu, animations, form validation
 │   ├── fonts/             Self-hosted Inter and Sora fonts (SIL OFL)
-│   └── images/            logo.png, marketplace-preview.png/.webp, og-image.jpg, icons
+│   └── images/            logo.png/.webp (official logo), marketplace-preview.png/.webp, og-image.jpg, icons
 └── includes/              Private: blocked from web access
     ├── config.php         Site settings (domain, email, company details)
     ├── bootstrap.php      Security headers, helper functions
@@ -72,8 +72,8 @@ Clean URLs: `/about`, `/contact`, `/privacy`, `/terms`. Requests to `/about.php`
 | Home page text | `index.php` |
 | Navigation & development bar | `includes/header.php` |
 | Footer | `includes/footer.php` |
-| Colours, fonts, layout | `assets/css/style.css` (design tokens at the top) |
-| Logo | Replace `assets/images/logo.png` with a square PNG (256×256 is a good size) |
+| Colours, fonts, layout | `assets/css/style.css` (design tokens at the top; brand orange `#e67817` comes from the logo) |
+| Logo | The official Windels logo (`brand/windels-logo-original.webp`) is used as `assets/images/logo.png` / `logo.webp`. Icons and favicons use the cart from the logo. Run `tools/generate-assets.js` to rebuild them from a new logo file. |
 
 If you change the domain, also update `robots.txt` and `sitemap.xml`.
 After you change CSS, JS or images, increase `ASSET_VERSION` in `config.php` so browsers download the new files.
@@ -137,7 +137,7 @@ php -S 0.0.0.0:8080 ../tools/dev-router.php
 ## Rebuilding the ZIP / assets (developers)
 
 - `tools/build-zip.sh`: rebuilds `wmpc-website.zip` from `public_html/`
-- `tools/generate-assets.js`: regenerates the logo, favicons, OG image and preview image (needs Node.js and `sharp`)
+- `tools/generate-assets.js`: builds the web logo, favicons, OG image and preview image from `brand/windels-logo-original.webp` (needs Node.js and `sharp`)
 - `tools/build-icons.js`: regenerates `includes/icons.php` from `@fortawesome/fontawesome-free`
 
 These tools are for development only and are not part of the uploaded website.
